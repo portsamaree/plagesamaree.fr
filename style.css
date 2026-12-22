@@ -25,3 +25,14 @@ footer{background:var(--e);color:var(--s);padding:3rem max(1.25rem,calc(50vw - 3
 .communes{columns:2 26rem;column-gap:3.5rem;margin:3rem 0}.communes section{break-inside:avoid-column;margin-bottom:2.2rem}.communes h2{font-size:1.35rem;margin-bottom:.4rem}
 table{width:100%;border-collapse:collapse;font-size:1rem;line-height:1.35}th{text-align:left;font-weight:500;color:var(--t);font-size:.9rem}td,th{padding:.45rem .6rem .45rem 0;border-bottom:1px solid var(--s);vertical-align:top}td:nth-child(2){white-space:nowrap}td:first-child{width:52%}
 @media(max-width:760px){nav .tel{display:none}.marque{white-space:nowrap}.une,.bande{grid-template-columns:1fr;gap:2.5rem}.bande{padding-block:4rem}.bande .mots{order:0!important}.une{padding-top:1.5rem}.ecran{width:min(80%,19rem)}}
+.matin[hidden]{display:none}.matin{grid-template-columns:1fr minmax(0,1.15fr)}
+.mer{position:relative;margin:0;justify-self:center;width:min(100%,calc(88vh*.725));border-radius:1.4rem;overflow:hidden;background:var(--s)}
+.mer canvas,.mer img{display:block;width:100%;height:auto;aspect-ratio:var(--ar)}.mer img{position:absolute;inset:-1px;width:calc(100% + 2px);height:calc(100% + 2px);aspect-ratio:auto}
+.mer span{position:absolute;font-size:clamp(.72rem,1.7vw,.92rem);line-height:1;transform:translateY(-50%);padding-left:.55em;white-space:nowrap}
+.mer span::before{content:"";position:absolute;left:-.2em;top:.3em;width:.4em;height:.4em;border-radius:50%;background:var(--e)}
+.mer .g{transform:translate(-100%,-50%);padding:0 .55em 0 0}.mer .g::before{left:auto;right:-.2em}
+.mer output{position:absolute;right:6%;top:41%;font:900 clamp(2.2rem,6vw,3.6rem)/1 var(--r);font-variant-numeric:tabular-nums}
+.mer button{position:absolute;right:6%;top:50%;min-height:2.75rem;padding:.4rem 1rem;border:0;border-radius:.8rem;background:var(--e);color:var(--sc);font:inherit;font-size:1rem;cursor:pointer}
+.mer button:focus-visible{outline:3px solid var(--eau);outline-offset:3px}
+.vagues{list-style:none;padding:0;margin:1.6rem 0;font-size:1rem;line-height:1.3}.vagues li{display:flex;align-items:center;gap:.7rem;padding:.25rem 0}.vagues i{width:2.2rem;height:1.1rem;border-radius:.3rem;background:var(--c)}
+@media(max-width:760px){.matin{grid-template-columns:minmax(0,1fr)}.mer{width:100%}}

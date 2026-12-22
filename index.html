@@ -14,6 +14,12 @@
 <p class="chapo">Plages à marée dessine l’eau qui monte et qui descend sur la photo aérienne de votre plage. Vous faites glisser l’heure, le sable apparaît.</p>
 <p><a class="bouton" href="https://apps.apple.com/fr/app/id6820409880">Télécharger sur l’App Store</a></p><p class="petit">Pour iPhone et Apple Watch. 2 015 plages, de Dunkerque à Hendaye.</p></div>
 <video class="ecran" width="540" height="1170" autoplay muted loop playsinline preload="metadata" poster="/img/loix.webp" aria-label="L’île de Ré : la mer se retire autour de Loix au fil de la journée"><source src="/img/loix.mp4" type="video/mp4"></video></section>
+<section class="bande sable matin" id="houle" hidden><div class="mots"><h2>La houle de ce matin</h2>
+<p>De 6 heures à midi, de Dunkerque à Biarritz. Les crêtes avancent dans le sens de la houle, la couleur donne la hauteur des vagues.</p>
+<ul class="vagues"><li><i style="--c:#7BC86C"></i>moins de 0,5 m</li><li><i style="--c:#3E8EDE"></i>0,5 à 1,25 m</li><li><i style="--c:#F2994A"></i>1,25 à 2,5 m</li><li><i style="--c:#E5533D"></i>2,5 à 4 m</li><li><i style="--c:#A066E8"></i>plus de 4 m</li></ul>
+<p>Pour cet après-midi, pour demain ou pour voir ce qui arrive vraiment sur votre plage, il faut <a href="https://apps.apple.com/fr/app/id6820409880">l’appli</a>.</p>
+<p class="petit">Prévision de Météo-France, modèle MFWAM.</p></div>
+<div class="mer" style="--ar:0.7446"><canvas role="img" aria-label="Carte animée de la houle de ce matin sur les côtes de la Manche et de l’Atlantique"></canvas><img src="/img/terre.webp" alt="" width="1200" height="1611"><span class=g style="left:94.0%;top:3.4%">Dunkerque</span><span style="left:68.8%;top:23.6%">Le Havre</span><span style="left:48.6%;top:21.7%">Cherbourg</span><span style="left:44.3%;top:34.5%">Saint-Malo</span><span style="left:16.3%;top:37.4%">Brest</span><span style="left:29.0%;top:45.5%">Lorient</span><span style="left:54.3%;top:65.3%">La Rochelle</span><span style="left:54.1%;top:83.8%">Arcachon</span><span style="left:49.7%;top:97.4%">Biarritz</span><output aria-live="off">6 h</output><button type="button">Pause</button></div></section>
 <section class="bande eau"><div class="mots"><h2>Touchez le sable, il vous dit jusqu’à quand</h2>
 <p>Un banc devant Arcachon, un rocher à moules, le passage vers une île : posez le doigt dessus et lisez ses heures à sec dans la journée.</p>
 <p>Le calcul part du relief mesuré au lidar et de la marée du port voisin. Il se fait sur le téléphone, même sans réseau.</p></div>
@@ -37,5 +43,5 @@
 <footer><p>Marées et relief : Shom. Photographies aériennes et relief : IGN. Houle, vent, ciel et vigilance : Météo-France.</p>
 <p>Les zones et les heures sont des calculs. Le vent et la pression les décalent. Renseignez-vous sur place et surveillez la mer qui remonte.</p>
 <p><a href="https://portsamaree.github.io/plages/">Confidentialité et assistance</a> · <a href="mailto:portsamaree.app@gmail.com">Nous écrire</a> · Vous naviguez ? <a href="https://portsamaree.fr/">Ports à marée</a></p></footer>
-<script>if(matchMedia('(prefers-reduced-motion: reduce)').matches)document.querySelectorAll('video').forEach(v=>{v.autoplay=false;v.pause();v.controls=true})</script>
+<script>if(matchMedia('(prefers-reduced-motion: reduce)').matches)document.querySelectorAll('video').forEach(v=>{v.autoplay=false;v.pause();v.controls=true})</script><script src="/houle.js" defer></script>
 </body></html>
